@@ -1,0 +1,282 @@
+<section class="page-section animate-fade-in">
+
+  <div class="container">
+
+    <div class="header-group" style="text-align: center; margin-bottom: 50px;">
+
+      <span class="badge" style="color: #000; border-color: #000;">**Atención Personalizada**</span>
+
+      <h2 class="section-title" style="color: #000;">**Ponte en Contacto**</h2>
+
+      <p class="section-subtitle" style="color: #000;">**Nuestro equipo te responderá en menos de 24 horas hábiles.**</p>
+
+    </div>
+
+
+
+    <div class="contact-wrapper" style="border: 1px solid #000;">
+
+      
+
+      <div class="contact-info" style="background: #f8fafc; color: #000;">
+
+        <div class="info-top">
+
+          <h3 style="color: #000;">**¿Listo para empezar?**</h3>
+
+          <p style="color: #000;">**Resuelve tus dudas sobre inscripciones, becas o metodologías de estudio.**</p>
+
+        </div>
+
+
+
+        <div class="info-details">
+
+          <div class="info-card">
+
+            <div class="info-icon" style="background: rgba(0,0,0,0.1); color: #000;">📍</div>
+
+            <div class="info-text">
+
+              <h4 style="color: #000;">**Nuestra Sede**</h4>
+
+              <p style="color: #000;">**Av. Innovación 123, Distrito Tech**</p>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="info-card">
+
+            <div class="info-icon" style="background: rgba(0,0,0,0.1); color: #000;">📧</div>
+
+            <div class="info-text">
+
+              <h4 style="color: #000;">**Email**</h4>
+
+              <p style="color: #000;">**admisiones@edutech.com**</p>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="info-card">
+
+            <div class="info-icon" style="background: rgba(0,0,0,0.1); color: #000;">📞</div>
+
+            <div class="info-text">
+
+              <h4 style="color: #000;">**Teléfono**</h4>
+
+              <p style="color: #000;">**+51 987 654 321**</p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="social-box">
+
+          <h4 style="color: #000;">**Nuestras Redes**</h4>
+
+          <div class="social-links">
+
+            <a href="#" style="background: #000; color: #fff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">**FB**</a>
+
+            <a href="#" style="background: #000; color: #fff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">**IG**</a>
+
+            <a href="#" style="background: #000; color: #fff; padding: 5px 10px; border-radius: 5px; text-decoration: none;">**IN**</a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="contact-form-container" style="background: #ffffff;">
+
+        <form class="contact-form" onsubmit="handleContactSubmit(event)">
+
+          
+
+          <div class="form-group">
+
+            <label style="color: #000;">**Nombre Completo**</label>
+
+            <input type="text" placeholder="Ej: Juan Pérez" required style="font-weight: bold; color: #000; border: 2px solid #000;">
+
+          </div>
+
+
+
+          <div class="form-group">
+
+            <label style="color: #000;">**Correo Electrónico**</label>
+
+            <input type="email" placeholder="juan@ejemplo.com" required style="font-weight: bold; color: #000; border: 2px solid #000;">
+
+          </div>
+
+
+
+          <div class="form-group">
+
+            <label style="color: #000;">**Curso de Interés**</label>
+
+            <select required style="font-weight: bold; color: #000; border: 2px solid #000;">
+
+              <option value="" disabled selected>**Selecciona una opción**</option>
+
+              <option value="ia">**Máster en Inteligencia Artificial**</option>
+
+              <option value="prog">**Programación Fullstack**</option>
+
+              <option value="mkt">**Growth Marketing**</option>
+
+              <option value="design">**Diseño UX/UI**</option>
+
+            </select>
+
+          </div>
+
+
+
+          <div class="form-group">
+
+            <label style="color: #000;">**Tu Mensaje**</label>
+
+            <textarea rows="4" placeholder="Cuéntanos en qué podemos ayudarte..." required style="font-weight: bold; color: #000; border: 2px solid #000;"></textarea>
+
+          </div>
+
+
+
+          <button type="submit" class="btn-primary shadow-orange" style="width: 100%; padding: 15px; font-size: 1rem; font-weight: 800; background: #000; color: #fff; border: none; cursor: pointer;">
+
+            **ENVIAR MENSAJE AHORA**
+
+          </button>
+
+        </form>
+
+      </div>
+
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<style>
+
+  .page-section { font-weight: 600; }
+
+
+
+  .contact-wrapper {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.5fr;
+
+    background: var(--white);
+
+    border-radius: 20px;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+
+    overflow: hidden;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+  }
+
+
+
+  .contact-info {
+
+    padding: 50px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+  }
+
+
+
+  .contact-info h3 { font-size: 1.8rem; margin-bottom: 10px; font-weight: 800; }
+
+  .info-details { margin: 40px 0; display: flex; flex-direction: column; gap: 30px; }
+
+  
+
+  .info-card { display: flex; gap: 15px; align-items: center; }
+
+  .info-icon { 
+
+    width: 45px; height: 45px; 
+
+    display: flex; align-items: center; justify-content: center; 
+
+    border-radius: 10px; font-size: 1.2rem;
+
+  }
+
+
+
+  .info-text h4 { font-weight: 800; margin: 0; }
+
+  .info-text p { font-weight: 600; margin: 0; } /* Subido a 600 para que sea más negro/grueso */
+
+
+
+  .contact-form-container { padding: 50px; }
+
+  
+
+  .form-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+
+  .form-group label { font-weight: 800; font-size: 0.85rem; text-transform: uppercase; }
+
+  
+
+  .form-group input, .form-group select, .form-group textarea {
+
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    background: #f8fafc;
+
+    font-size: 1rem;
+
+    transition: all 0.3s;
+
+  }
+
+
+
+  @media (max-width: 850px) {
+
+    .contact-wrapper { grid-template-columns: 1fr; }
+    .contact-info { padding: 40px 30px; }
+  }
+</style>

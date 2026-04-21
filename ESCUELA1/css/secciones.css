@@ -1,0 +1,36 @@
+.page-section {
+    padding: 80px 5%;
+}
+
+.page-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--primary-blue);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* FORMULARIO */
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    align-self: flex-start;
+}

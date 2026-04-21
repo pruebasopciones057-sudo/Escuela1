@@ -1,0 +1,124 @@
+/* Variables globales */
+:root {
+    --edu-blue: #1a2a6c;  
+    --edu-gold: #f2a341;  
+    --edu-text: #334155;  
+    --edu-bg: #f8fafc;   
+}
+
+/* Cabecera de la sección */
+.about-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.badge-edu {
+    background: rgba(26, 42, 108, 0.1);
+    color: var(--edu-blue);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.title-edu {
+    color: var(--edu-blue);
+    font-size: 2.5rem;
+    margin-top: 15px;
+    font-weight: 800;
+}
+
+.title-edu b, .title-edu strong {
+    color: var(--edu-gold);
+}
+
+.divider {
+    width: 60px;
+    height: 4px;
+    background: var(--edu-gold);
+    margin: 20px auto;
+    border-radius: 2px;
+}
+
+.intro-text {
+    color: var(--edu-text);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Grid de Tarjetas */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card-edu {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.card-edu:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid var(--edu-gold);
+}
+
+.card-img {
+    position: relative;
+    height: 220px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.icon-tag {
+    position: absolute;
+    bottom: -20px;
+    right: 20px;
+    background: var(--edu-gold);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 15px rgba(242, 163, 65, 0.4);
+}
+
+.card-body-edu {
+    padding: 40px 25px 25px;
+}
+
+.card-body-edu h3 {
+    color: var(--edu-blue);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.card-body-edu p {
+    color: var(--edu-text);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.card-body-edu b, .card-body-edu strong {
+    color: var(--edu-blue);
+    font-weight: 700;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .title-edu { font-size: 2rem; }
+}
